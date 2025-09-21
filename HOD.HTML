@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>finance</title>
+    <meta http-equiv="refresh" content="10000">
+    <STYLE>
+        body{
+            background-color: gray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url(bg28.jpg);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            margin: 10px;
+            flex-direction: column;
+            height: 100vh;
+        }
+        form{
+            background-color: transparent;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 0 30px white;
+            box-sizing: border-box;
+            width: 500px;
+            border-radius: 10px;
+            padding-left: 15px;
+            padding-right: 20px;
+        }
+        form:hover{
+            box-shadow: 0 0 30px blue;
+            width: 600px;
+            transition: .3s ease-in-out;
+        }
+        input{
+            height: 40px;
+            border: 0;
+            width: 98%;
+            background-color: transparent;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            padding-left: 15px;
+            padding-right: 0;
+            margin-right: 20px;
+        }
+        fieldset{
+            border-radius: 10px;
+            margin-bottom: 15px;
+            padding-right: 10px;
+        }
+        legend{
+            border-radius: 10px;
+            color: white;
+        }
+        button{
+            background-color: rgb(250, 75, 6);
+            height: 30px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            margin-left: 15px;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        button:hover{
+            padding: 5px 15px;
+            background-color: rgb(6, 61, 240);
+            transition: .5s ease-in-out;
+        }
+        h1{
+            color: rgb(47, 0, 255);
+            margin-left: 25%;
+            text-shadow: 0 0 20px;
+        }
+        footer{
+            margin-bottom: 10px;
+            opacity: 0;
+        }
+        footer:hover{
+            color: rgb(180, 3, 3);
+            opacity: 1;
+        }
+    </STYLE>
+</head>
+<body>
+    <form action="submit" method="post">
+        <h1>LEVEL 2 CLEARENCE</h1>
+        <fieldset>
+            <legend>USERNAME*</legend>
+            <INPUT TYPE="TEXT" id="login" required/>
+        </fieldset>
+        <fieldset>
+            <legend>PASSWORD*</legend>
+            <INPUT TYPE="PASSWORD" minlength="6" maxlength="12" id="login" required/>
+        </fieldset>
+        <BUTTON id="btn" onclick="myFunc()"><A HREF="HEADS.HTML">SIGN IN</A></BUTTON><br>
+        <BUTTON id="btn"><A HREF="VIEW.HTML">HOME</A></BUTTON>
+        <p>
+            <footer>
+                &copy;OUTCAST DHO
+            </footer>
+    </form>
+    <script>
+       
+      </script>
+</body>
+</html>

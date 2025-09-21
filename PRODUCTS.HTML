@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+    <meta http-equiv="refresh" content="10000">
+    <link rel="stylesheet" href="PRO.CSS">
+</head>
+<body>
+    <SECTION class="pro">
+        <H1>PRODUCTS</H1>
+
+        <TABLE>
+            
+            <TR><TH>S.NO</TH><TH>PRODUCT NAME</TH><TH>PRICE</TH></TR>
+            <TR><TD>1</TD><TD>Portfolio Website</TD><TD>$5.00</TD></TR>
+            <TR><TD>2</TD><TD>Weather App</TD><TD>$2.00</TD></TR>
+            <TR><TD>3</TD><TD>Digital smart clock</TD><TD>$2.00</TD></TR>
+            <TR><TD>4</TD><TD>TO-DO App</TD><TD>$3.00</TD></TR>
+            <TR><TD>5</TD><TD>Company Website</TD><TD>$8.00</TD></TR>
+            <TR><TD>6</TD><TD>Digital Tracker</TD><TD>$4.00</TD></TR>
+            <TR><TD>7</TD><TD>Blog website</TD><TD>$5.00</TD></TR>
+            <TR><TD>8</TD><TD>Games</TD><TD>$5.00</TD></TR>
+            <TR><TD>9</TD><TD>Cryptocurrency Wallet</TD><TD>$3.00</TD></TR>
+            
+        </TABLE>
+
+        <form action="">
+            <h3>MAKE YOUR ORDER</h3>
+
+            <Fieldset>
+                <legend>PERSONAL DETAILS</legend>
+                <INPUT TYPE="TEXT" id="det" placeholder="NAME" required/><BR>
+                <INPUT TYPE="EMAIL" id="det" placeholder="EMAIL" required/><BR>
+                <INPUT TYPE="TEL" id="det" placeholder="PHONE NUMBER" maxlength="13" required/>
+                <!--<INPUT TYPE="TEXT" placeholder="PRODUCT NAME"/>-->
+            </Fieldset>
+            <Fieldset>
+                <Legend>PRODUCT</Legend>
+              <!--<SELECT required contenteditable="true">
+                    
+                    <OPTGROUP >TYPE</OPTGROUP>
+                    <OPTION>PORTFOLIO WEB</OPTION>
+                    <OPTION>WEATHER APP</OPTION>
+                    <OPTION>TO-DO APP</OPTION>
+                    <OPTION>DIGITAL CLOCK</OPTION>
+                    <OPTION>COMPANY WEB</OPTION>
+                    <OPTION>TRACKER</OPTION>
+                    <OPTION>BLOG WEBSITE</OPTION>
+                    <OPTION>GAME</OPTION>
+                    <OPTION>PAYMENT GATEWAY</OPTION>
+                    <OPTION>CRYPTOCURRENCY WALLET</OPTION>
+                </SELECT>-->
+               <input type="text" id="det" placeholder="PRODUCT NAME" required/><BR>
+                <textarea name="descrption" id="descrption" placeholder="Description of the desired product" cols="20" maxlength="200"></textarea>
+            </Fieldset>
+            <INPUT TYPE="SUBMIT" id="sub" onclick="all()" value="SUBMIT" /></button>
+            <footer>
+                &copy; OUTCAST DHO
+            </footer>
+        </form>
+
+        <aside>
+            <nav>
+                <h2>DHO CORP</h2><BR><small>MORE FROM DHO</small>
+            <ul>
+               <li><a href="index.html"><span>HOME</span></a></li>
+                <li><a href="CAT.HTML">Category</a></li>
+                <li><a href="VERSION.HTML">Versions</a></li>
+                <li><a href="CONTACT.HTML">Contacts</a></li>
+                <!--<li><a href="CAT.HTML">Category</a></li>
+                <li><a href="CAT.HTML">Category</a></li>-->
+            </ul>
+            <p><a href="HELP3.HTML">HELP</a></p>
+        </nav>
+        </aside>
+        
+    </SECTION>
+    <script>
+    const button=document.getElementById('sub');   
+    const pro=document.getElementById('det');
+    const text=document.getElementsByTagName('textarea');
+             
+                 
+    button=function next(){  
+    if (pro==="" || text===""){
+    alert("please fill all fields");
+    }
+    else{
+    alert("Thank you for placing your order");
+     }
+    };    
+
+    button.addEventListener("click",next());
+       
+                            
+    </script>
+</body>
+</html>

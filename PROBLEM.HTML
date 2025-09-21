@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>problem</title>
+    <meta http-equiv="refresh" content="10000">
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            box-shadow: 0 0 30px;
+            padding: 25px;
+            border-radius: 8px;
+        }
+        fieldset{
+            border-radius: 5px;
+            border: 0;
+        }
+        textarea{
+            width: 100%;
+            height: 100%;
+            border-radius: 4px;
+        }
+        button{
+            width: 80px;
+            height: 30px;
+            border-radius: 5px;
+            background-color: rgb(168, 166, 166);
+        }
+        button a{
+            text-decoration: none;
+            color: black;
+        }
+        h1{
+            margin-left: 25%;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <form action="">
+            <h1>PROBLEM SUMMARY</h1>
+            <fieldset>
+                <p>
+                    Try to restart the program and check if the problem persists.
+                    If there is no change, describe the problem below
+                </p>
+                <legend></legend>
+                <TExtarea placeholder="Problem description" rows="5"></TExtarea>
+            </fieldset>
+            <button id="btn"><a href="index.html">SUBMIT</a></button>
+        </form>
+    </section>
+    <script>
+        const button=document.getElementById("btn");
+        button.addEventListener("click",event=>{
+            alert("Please restart the program to allow the changes to be made");
+        });
+    </script>
+</body>
+</html>

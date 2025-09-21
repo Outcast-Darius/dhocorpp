@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <TITLE>WEB LOG</TITLE>
+    <meta http-equiv="refresh" content="10000">
+        <link rel="STYLESHEET" TYPE="TEXT/CSS" HREF="LG.css">
+</head>
+<body>
+    
+</body>
+
+    <BODY>
+        <FORM action="LOGIN.PHP" method="post">
+            <H1><CENTER>LOGIN</CENTER> </H1>
+            <fieldset>
+                <FIELDSET>
+                    <LEGEND>USERNAME*</LEGEND>
+                    <INPUT TYPE="TEXT" NAME="USERNAME"/>
+                </FIELDSET>
+                <FIELDSET>
+                    <LEGEND>PASSWORD*</LEGEND>
+                    <INPUT TYPE="PASSWORD" NAME="PASSWORD"/>
+                </FIELDSET>
+              
+              <BUTTON onclick="myFunc()"><A HREF="EMPLOYEE.HTML">SIGN IN</A></BUTTON><BR><p>
+               <BUTTON ><A HREF="RESET.HTML">forgot password</A></BUTTON>
+               
+               
+            </Fieldset>
+            
+            Do you have an account?<br><p>
+            <a href="ACCOUNT.HTML" id="blue">CREATE ACCOUNT</a>
+            <P>
+                <button><a HREF="index.html">HOME</a></button>
+
+                
+                <P>
+               <footer> &copy;OUTCAST_DHO<BR></footer>
+
+        </FORM>
+        <script>
+            const button=document.getElementById("btn");
+            button.onclick = myFunc();
+             {
+              let USERNAME;
+              USERNAME=document.getElementsByTagName("input").innerHTML;
+              if (USERNAME==""){
+              alert('PLEASE FILL ALL FIELDS'); 
+              return false;
+              }      
+            };
+          </script>
+    </BODY>
+</HTML>

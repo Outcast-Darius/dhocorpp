@@ -1,0 +1,164 @@
+style{
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    background: rgb(20, 20, 20);background: linear-gradient(rgb(72, 87, 72),rgb(3, 51, 3));
+    background: color-mix(in srgb,rgb(3, 44, 3) 50%, rgb(43, 19, 19) 30%);
+    animation: body 5s ease-in-out;
+    word-spacing: normal;
+    background-image: url("LOGO.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-content: auto;
+    align-items: center;
+
+}
+/*.image-frame{
+    position: absolute;
+    right: 0;
+    bottom:0;
+    width: 450px;
+    height: 700px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0  30PX blue, 0 0 40px rgb(44, 202, 44);
+    animation:glow-border 1.5s infinite alternate ;
+}
+.profile-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}*/
+ul{
+    text-decoration: none;
+    align-items: start;
+    align-self: first baseline;
+    border: 1px;
+    border-radius: 5px;
+}
+button{
+    align-self: auto;
+    background-color: transparent;
+    border-radius: 10px;
+    height: 25px;
+    align-items: center;
+    align-content: center;
+    font-weight: bold;
+    margin: 5px;
+    margin-bottom: 5px;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-top: 5px;
+}
+a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 20px;
+    padding: 15px;
+}
+button:hover{
+    background-color: rgb(250, 252, 250);
+    box-shadow: 0 0 40px rgb(39, 2, 248);
+    animation: 5s ease-in-out;
+}
+
+.button-container{
+    display: flex;
+    width: 100px;
+    padding: 20px;
+    top: 20px;
+    left: 50px;
+    position: absolute;
+    margin: 50px;
+    justify-content: flex-start;
+    gap: 100px;
+    transform: translate(-50%);
+    grid-template-rows: max-content;
+}
+.btn{
+    cursor: pointer;
+}
+/*
+image{
+    position: relative;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 0;
+}*/
+button#LOG OUT{
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+}
+h1{
+    color: blue;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 38px;
+    text-shadow: 0 0 40px black;
+    margin-top: 0;
+}
+marquee{
+    color: white;
+    scroll-behavior: smooth;
+    font-size: 18px;
+    font-weight: bold;
+    animation-duration: 5s;
+    font-family: 'Old English TM', Times, serif;
+}
+nav{
+    color: darkblue;
+    margin-left: 50px;
+}
+.nav[type="a"]{
+    color: blue;
+}
+/*.sidebar{
+    height: 100vh;
+    width: 100px;
+    position: fixed;
+    background-color: #333;
+    padding-top: 20px;
+}
+.sidebar button{
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+.sidebar button:hover{
+    background-color: #575757;
+}*/
+details{
+    box-sizing: border-box;
+    align-self: left;
+    margin-left: 0;
+    background-color: transparent;
+    border-radius: 1px;
+    width: 200px;
+    justify-content: left;
+    height: auto;
+    cursor:default;
+}
+a:hover{
+    color: blue;
+    transform: scale(1.2);
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 15px;
+    
+}
+details:hover{
+    background-color: white;
+    box-shadow:0 0 20px #333;
+    padding-bottom: 50px;
+}
+

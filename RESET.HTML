@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<HTML>
+    <HEAD>
+        <title>reset</title>
+        <meta http-equiv="refresh" content="10000">
+        <LINK REL="STYLESHEET" HREF="RES.CSS">
+    </HEAD>
+    <body>
+    <form action="submit" method="post" onsubmit="return myFunc()">
+        <H1><CENTER>SEND CODE</CENTER></H1>
+        Enter your email address to receive verification code.
+        <fieldset>
+            <LEGEND>EMAIL</LEGEND>
+            <INPUT TYPE="EMAIL" />
+        </fieldset>
+        Enter phone number if you can't access your email
+        <fieldset>
+            <legend>PHONE NUMBER*</legend>
+            <input type="tel" id="number" maxlength="13" SIZE="10" inputmode="tel"  required/>
+        </fieldset>
+        <BUTTON ><A HREF="VERIFICATION.HTML" onclick="myFunc()">SEND CODE</A></BUTTON><p>
+            <button><a HREF="index.html">CANCEL</a></button>
+            <br>
+                <footer>&copy;OUTCAST DHO  </footer>
+    </form>
+   <script>
+    const det=document.getElementById("number").value;
+        function myFunc(){
+          if (det =="" ){
+          alert("PLEASE FILL ATLEAST ONE FIELD"); 
+          return false;
+          }
+          
+        }
+    </script>
+    </body>
+</HTML>

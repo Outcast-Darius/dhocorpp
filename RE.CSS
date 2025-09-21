@@ -1,0 +1,95 @@
+style{
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: color-mix(in srgb,blue 30%, green 50%);
+    height: 100vh;
+    justify-content: auto;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    display: flex;
+    background-image: url(bg9.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: left;
+}
+form{
+    background-color: transparent;
+    backdrop-filter: blur(30px);
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgb(220, 220, 226);
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    color: white;
+    display: flex;
+    padding: 10px;
+    margin-top: 30px;
+    width: 380px;
+    margin-bottom: 50px;
+}
+input{
+    margin-left: 20px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    background-color: transparent;
+    width: 200px;
+    height: 30px;
+    color: white;
+    font-size: 16px;
+}
+table{
+    border-width: 2px;
+    border-style: solid;
+    margin-left: 10px;
+    margin-right: 5px;
+    border-radius: 2px;
+    margin-bottom: 15px;
+}
+button{
+    background-color: aqua;
+    border-radius: 5px;
+    width: 50px;
+    height: 30px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+td{
+    width: auto;
+    height: 20px;
+    border-radius: 3px;
+    border-color: rgb(223, 220, 220);
+    border-width: 1px;
+    backdrop-filter: blur(40px);
+    border-style: solid;
+}
+A{
+    text-decoration: none;
+    color: black;
+}
+button:hover{
+    box-shadow: 0 0 30px blue;
+    background-color: rgb(32, 206, 32);
+    margin: 10px 15px;
+}
+fieldset{
+    border: 0;
+}
+th{
+    border-color: rgb(179, 177, 177);
+    border-width: 2px;
+    border-style: solid;
+}
+input[type="Currency"]{
+    width: 250px;
+    align-self: left;    
+}
+form:hover{
+    box-shadow:0 0 30px blue;
+    width: 450px;
+    backdrop-filter: blur(30px);
+}

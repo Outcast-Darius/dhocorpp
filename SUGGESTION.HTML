@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>suggestion</title>
+    <meta http-equiv="refresh" content="10000">
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 30px ;
+            border-radius: 5px;
+            padding: 20px;
+        }
+        fieldset{
+            border-radius: 5px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 0;
+        }
+        input{
+            height: 30px;
+            border-radius: 5px;
+            width: 100%;
+        }
+        textarea{
+            border-radius: 5px;
+            width: 100%;
+            margin: 0;
+        }
+        button{
+            width: 70px;
+            height: 30px;
+            background-color: grey;
+            border-radius: 5px;
+            
+        }
+        button a{
+            text-decoration: none;
+            color: black;
+        }
+        button:hover{
+            background-color: aqua;
+            width: 80px;
+            
+        }
+        form:hover{
+            box-shadow: 0 0 30px rgb(77, 77, 233);
+            width: 800px;
+        }
+        h1{
+            color: rgb(1, 1, 41);
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <form action="">
+            <h1>SUGGESTIONS</h1>
+            <P>Please suggest on what you want us to do to improve your experience with our products</P>
+            <fieldset>
+                <legend>TOPIC</legend>
+                <INPUT TYPE="TEXT" id="suggest"/>
+            </fieldset>
+            <fieldset>
+            <textarea rows="10"  placeholder="Type your suggestion here"></textarea>
+            </fieldset>
+            <button id="btn" onclick="suggest()"><a href="index.html">SUBMIT</a></button>
+        </form>
+    </section>
+    <script>
+        const text=document.getElementsByTagName("input");
+        const button=document.getElementById("btn");
+        const isinput=true; 
+        function suggest(){
+           
+            if(text==isinput){
+                alert("Please Fill you suggestion");
+                
+            }
+            else{
+                confirm("Are you sure you want to submit this?"); 
+                alert("Thank you for your suggestion.It will be reviewed and feedback sent to you as soon as possible");   
+            }
+              
+        }
+        button.addEventListener('click',event=>{
+            suggest();})    
+    </script>>
+</body>
+</html>

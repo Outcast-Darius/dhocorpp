@@ -1,0 +1,186 @@
+body{
+    background-color: rgb(53, 51, 51);
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    background-image: url(bg8.jpg);
+    background-attachment: fixed;
+}
+.pro td{
+    padding: 10px;
+    margin: 10px;
+    width: auto;
+}
+aside{
+        max-width: 200px;
+        min-height: 100vh;
+        padding: 15px 10px;
+        background-color: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(20px);
+        top: 3%;
+        left: 0;
+        box-shadow: 8px 0 30px  rgba(10, 10, 10, 0.3);
+        border-radius: .5em;
+}
+.pro{
+    margin: 0;
+    background-image: url(bg8.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    background-color: transparent;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    position: relative;
+}
+.pro table{
+    
+    left: 0;
+    position: absolute;
+    padding: 10px 20px;
+    display: flex;
+    align-items: right;
+    justify-content: space-between;
+    background-color: transparent;
+    align-content:right;
+    align-self: right;
+    margin-left: 300px;
+    margin-top: 50px;
+    backdrop-filter: blur(30px);
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgb(10, 10, 10);
+   
+}
+.pro table:hover{
+    box-shadow: 0 0 30px rgb(50, 50, 218);
+    backdrop-filter: blur(50px);
+    width: 400px;
+}
+th{
+    text-decoration: underline;
+    color: black;
+}
+h1{
+    position: absolute;
+    left: 30%;
+    color: blue;
+    padding-bottom: 20px;
+}
+    aside li{
+        padding: 10px 20px;
+        border-block-start: 1px solid black;
+        border-block-end: 1px solid grey;
+        transition: .5s;
+        list-style: none;
+    }
+    aside li a{
+        text-decoration: none;
+        color: black;
+    }
+    aside li:hover{
+        padding: 10px 25px;
+        margin-left: 20px;
+        transition: .5s;
+    }
+    aside li a:hover{
+        
+        transition: .5s ease-in-out ;
+    }
+    small{
+        margin-top: 0;
+        margin-left: 20px;
+        color: rgb(14, 5, 5);
+    }
+    h2{
+        margin-bottom: 0;
+        margin-left: 0;
+        padding-bottom: 0;
+        background-color: rgba(255, 255, 255, 0.3);
+        padding: 14px 10px;
+        font-weight: bold;
+        border-radius: 3px;
+    }
+    span:hover{
+        color: blue;
+    }
+    form{
+        width: 400px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        background-color: transparent;
+        backdrop-filter: blur(30px);
+        position:absolute;
+        justify-self: right;
+        align-self: center;
+        margin-left:800px;
+        margin-top: 50px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 30px rgb(216, 54, 4);
+    }
+    form:hover{
+        box-shadow: 0 0 30px rgb(50, 50, 218);
+        width: 500px;
+        backdrop-filter:blur(15px)
+    }
+    input{
+        width: 100%;
+        margin-top: 5px;
+        height: 30px;
+        border-radius: 5px;
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    h3{
+        margin-left: 25%;
+        color: blue;
+    }
+    input[type='submit']{
+        margin-top: 10px;
+        width: 80px;
+        background-color: rgb(16, 16, 71);
+        backdrop-filter: blur(20px);
+    }
+    input[type='submit']:hover{
+        background-color: rgb(11, 11, 230);
+        box-shadow: 0 0 10px rgb(216,54,4);
+        color: white;
+    }
+    fieldset{
+        border-radius: 5px;
+        border-color: black;
+    }
+    select{
+        width: 100%;
+        border-radius: 5px;
+    }
+    footer{
+        margin-top: 10px;
+        opacity: 0;
+    }
+    footer:hover{
+        opacity: 1;
+        color: rgb(87, 4, 4);
+    }
+    textarea{
+        width: 100%;
+        margin-top: 5px;
+        border-radius: 3px;
+    }aside p a{
+        margin-left: 30px;
+        color: rgb(27, 235, 8);
+        font-size: 1.5rem;
+        text-decoration: none;
+    }
+    aside p a:hover{
+        padding: 15px ;
+        color: rgb(7, 7, 241);
+    }

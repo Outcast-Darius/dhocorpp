@@ -1,0 +1,100 @@
+body{
+    background-color: grey;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(bg18.jpg);
+    color: white;
+}
+.eve{
+    background-color:transparent;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    
+}
+table{
+    background-color: transparent;
+    backdrop-filter: blur(25px);
+    border-style: solid;
+    border: 1;
+    border-color: transparent;
+    padding: 25px;
+    margin-bottom: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 20px;
+}
+td{
+    border-style:solid;
+    border-width: 1px;
+    border: 1;
+    padding-left: 10px;
+    border-color: black;
+    width: auto;
+    height: auto;
+}
+th{
+    border: 1;
+    border-style: ridge;
+    border-color: black;
+    border-width: 1px;
+    background-color: rgb(24, 9, 19);
+}
+tr{
+    border: 1;
+    border-style: solid;
+}
+button{
+    margin-top: 20px;
+    width: 60px;
+    height: 25px;
+    background-color: aquamarine;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgb(50, 97, 89);
+}
+button a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+button:hover{
+    padding: 5px 10px;
+    margin: 5px 10px;
+    box-shadow: 0 0 20px rgb(56, 83, 56);
+    background-color: greenyellow;
+}
+caption{
+    margin-bottom: 10px;
+    color: white;
+}
+table:hover{
+    box-shadow: 0 0 20px rgb(21, 5, 240);
+    width: 800px;
+}
+h1{
+    color: rgb(0, 255, 55);
+    margin-left: 40%;
+    backdrop-filter: blur(20px);
+    padding: 5px;
+    border-radius: 5px;
+    text-shadow: green;
+}
+strong{
+    margin-bottom: 0;
+    color: rgb(4, 252, 4);
+}
+li{
+    margin-top: 0;
+    color: rgb(182, 182, 182);
+}

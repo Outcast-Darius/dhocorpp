@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>heads view</title>
+    <meta http-equiv="refresh" content="10000">
+    <style>
+        body{
+            min-height: 100vh;
+            flex-direction: column;
+            display: flex;
+            margin: 0;
+            background-color: grey;
+            background-image: url(bg33.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .head aside{
+            max-width: 250px;
+            backdrop-filter: blur(20px);
+            min-height: 100vh;
+            box-shadow: 0 0 25px;
+            border-radius: 5px;
+            margin-left:0;
+        }
+        aside li{
+            position: relative;
+            margin-right:20px;
+            padding:8px;
+            list-style: none;
+            border-block-start: 1px solid black;
+            border-block-end: 1px solid grey;
+        }
+        li:hover{
+            padding-left: 30px;
+            padding-top: 10px;
+            transition: .7s ease-out;
+            margin-left: 15px;
+        }
+        li a{
+            text-decoration: none;
+            color: wheat;
+        }
+        p a{
+            text-decoration: none;
+            color: green;
+            font-size: 1.5rem;
+            margin-left: 30px;
+        }
+        p a:hover{
+            margin-left: 50px;
+            padding-top: 20px;
+            color: blue;
+        }
+        h1{
+            color: whitesmoke;
+            padding-top: 20px;
+            margin: 10px 25px;
+            font: 1.5em;
+            text-shadow: 0 0 30px;
+            margin-bottom: 0;
+        }
+        nav{
+            color: rgb(238, 14, 89);
+            position:absolute;
+            margin-left: 40%;
+            margin-top: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        .profile{
+            position:absolute;
+            top: 50%;
+            left: 60%;
+            transform: translate(-50%,-50%);
+            width: 400px;
+            
+        }
+        .profile img{
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 2px ridge rgb(184, 107, 214);
+            object-fit: cover;
+            overflow: hidden;
+            box-shadow: 0 0 25px rgb(184, 53, 118);
+        }
+        .profile p{
+            font-size: 2em;
+            color: rgb(9, 191, 247);
+            font-weight: bold;
+        }
+        .profile p:hover{
+            color: blue;
+            text-shadow: 0 0 40px;
+        }
+        .profile p small{
+            color: rgb(3, 3, 3);
+            font-weight: normal;
+            text-shadow: 0 0 20px white;
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body>
+    <section class="head">
+        <nav> WELCOME TO H.O.D AND H.R WINDOW</nav>
+        <aside>
+            <h1>OUTCAST DHO</h1>
+            <UL>
+                <LI><A href="VIEW.HTML">HOME</A></LI>
+                <LI><A href="STAFF.HTML">STAFF </A></LI>
+                <LI><A href="STUDENT.HTML">PERFORMANCE</A></LI>
+                <LI><A href="PLAN.HTML">EVENTS</A></LI>
+            </UL>
+            <P>
+                <A href="HELP.HTML">HELP</A>
+        </aside>
+        <DIV class="profile">
+                <img src="Image1.jpg" alt=""> 
+                <P>
+                    DHO CORP<BR>
+                        <SMALL>Transformers of Future in Present</SMALL>
+                </P>       
+        </DIV>
+    </section>
+</body>
+</html>

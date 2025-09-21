@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<HTML>
+    <HEAD>
+        <TITLE>VERIFY</TITLE>
+        <meta http-equiv="refresh" content="10000">
+        <link rel="stylesheet" href="VER.CSS">
+    </HEAD>
+    <BODY>
+        <FORM action="submit" method="post">
+            <H1><CENTER>VERIFICATION</CENTER></H1><p>
+                Enter 6 digit code sent to you to verify it's you trying to reset password
+                <p>
+                <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                    <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                        <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                            <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                                <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                                    <INPUT TYPE="TEXT" maxlength="1" Name="code" pattern="\d*" inputmode="numeric" required/>
+                                        <p>
+                                            
+                <button onsubmit="myFunc()"><a HREF="PASSWORD.HTML">CONTINUE</a></button>
+                <P>
+                <BUTTON><A HREF="LOGIN.HTML">CANCEL</A></BUTTON>
+                <p>
+                <footer>
+                    &copy;OUTCAST DHO
+                </footer>
+        </FORM>
+        <script>
+            function myFunc(){
+              const code=document.getElementsByName("code")[0].value;
+              if (code=="" ){
+              alert("PLEASE FILL ALL FIELDS"); 
+              return false;
+              }
+            }
+        </script>
+    </BODY>
+</HTML>
+

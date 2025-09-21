@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <HEAD>
+        <title>ABOUT</title>
+        <MARQUEE speed="10ms" direction="right" size="30"><H3>DHO CORP </h3></MARQUEE>
+        <HR width="100%" height="10px" color="darkblue">
+            <meta http-equiv="refresh" content="10000">
+            <LINK REL="STYLESHEET" href="AB.CSS">
+    </HEAD>
+    <BODY>
+        <section>
+            <div class="company">
+                <h2>COMPANY HISTORY</h2>
+                <P>
+                    DHO CORP is a software solution company which was established by Outcast DHO in the year 2025 as part of his future investment.
+                    DHO CORP was at first a front-end development base which developed a real world client side website application, later on the company incoperated Back-end development,mobile application and game development.
+                </P>
+                <h2>OBJECTIVE</h2>
+                <P>
+                    <li>Provide software solution to every field. </li>
+                    <li>Develop high quality and user application.</li>
+                    <li>Impact programming skills to the growing generation.</li>
+                </P>
+                
+            </div>
+
+            <!--This class "show" will only be seen when button "More" is clicked-->
+            <div id="show">
+                <h2>VISION</h2>
+                <P>
+                    <LI>Transforming world into smartworld by 2030.</LI>
+                    <li>Ensure seamless flow of information.</li>
+                </P>
+
+                <h3>ABOUT <small>DHO CORP</small></h3>
+        <span><h1>PROFESSIONALISM</h1></span>
+        <ol type="1">
+            <li>Front-end Developer</li>
+            <ul type="dot">
+                <li>HTML AND HTML 5</li>
+                <li>CSS 3</li>
+                <LI>JAVASCRIPT</LI>
+            </ul>
+            <LI>Back-end Developer</LI>
+            <ul type="circle">
+                <li>SQL</li>
+                <li>PYTHON</li>
+                <li>C LANGUAGE</li>
+                <li>C ++</li>
+                <LI>C #</LI>                
+            </ul>
+            <li>PHP</li>
+            <li>JAVA</li>
+            <LI>RUBY</LI>
+            <LI>SWIFT</LI>
+            <LI>R</LI>
+            <LI>SCALA</LI>
+
+            <!--<li></li>-->
+        </ol>
+        
+        <span><h1>CONTACTS</h1></span>
+        <OL type="i">
+            <b>You can reach out to us through:</b>
+            <li>CALL/ SMS & TEXT /WHATSAPP : </li>
+            0769011916
+            <li>SEND EMAIL TO: </li>
+            outcastdarius@gmail.com
+        </OL>
+            </div>
+            
+
+            <!-- This section will always be visible whenever the page is opened . It will then move down when "more" button is clicked-->
+        <HR width="100%" color="blue" height="10px" align="left" stle="double">
+        
+        <DIV class="container">
+            <div class="sidebar">
+                <button><a href="index.html">HOME</a></button>
+                <button onclick="slideDown()">MORE</button>
+                <button onclick="slideUp()">LESS</button>
+                
+                <footer>&copy; OUTCAST DHO</footer>
+                <form action="">
+                    <div class="dp">
+                        <img src="contact.jpg" alt="profile picture"><br>
+                        <LABEL>OUTCAST DHO<br>
+                            <SMAll>
+                               | GAME | WEB DEVELOPER   |
+                            </small>
+                               
+                        </LABEL>
+                    </div>
+                    <p>
+                    FOLLOW ON: facebook, Instagram and twitter <br><span id="fb">@ Outcast DHO </span>
+                    </p>
+                    <nav>
+                     <li><a href="tel:+254769011916">CALL </a><br></li>
+                    <li><a href="sms:+254769011916">SEND SMS</a><br></li>
+                    </nav>
+                    
+                </form>
+            </div>
+                
+        </DIV>
+        <!--<footer><LI>&copy; OUTCAST DHO</LI>
+           <LI>OUTCAST DHO <sup><small>TM</small></sup></LI>
+        </footer>-->
+        </section>
+        <script>
+            function slideUp(){
+                const elem=document.getElementById("show");
+                elem.style.maxHeight="0px";
+            }
+            function slideDown(){
+                const elem=document.getElementById("show");
+                elem.style.maxHeight="100%";
+            }
+            window.onload=slideUp();
+        </script>
+    </BODY>
+</html>

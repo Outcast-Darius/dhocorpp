@@ -1,0 +1,97 @@
+style{
+    padding: 0;
+    margin: 0;
+    font-style: normal;
+    font-size: 11px;
+}
+form{
+    background-color: transparent;
+    box-sizing: border-box;
+    border-radius: 15px;
+    box-shadow: 0 0 30px #fff;
+    align-items: left;
+    align-self: left;
+    align-content: left;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    width: 350px;
+    height: auto;
+    position: center;
+    color: white;
+    font-size: 15px;
+    padding: 15px;
+    margin-top: 40px;
+    backdrop-filter: blur(20px);
+}form:hover{
+    box-shadow:0 0 30px blue;
+}
+body{
+    margin: 0;
+    background-color: rgb(3, 22, 3);
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    justify-content: center;
+    display: flex;
+    background-image: url(bg12.jpg);
+}
+legend{
+    width: 400px;
+    background-color: transparent;
+    color: rgb(82, 230, 13);
+    font-weight: bold;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+input{
+    width: 250px;
+    align-self: center;
+    background-color: transparent;
+    height: 30px;
+    color: white;
+    backdrop-filter: blur(40px);
+    border-radius: 5px;
+}
+fieldset{
+    background-color: transparent;
+    border: 0;
+    box-shadow:inset;
+}
+button{
+    align-self: left;
+    align-items: left;
+    align-content: left;
+    background-color: transparent;
+    border-radius: 5px;
+    text-shadow: white;
+    position: relative;
+    width:100px;
+    height:30px;  
+    left: 20px;
+
+}
+button:hover{
+    background-color: rgb(40, 186, 235);
+    animation: 3s ease-in-out; 
+    box-shadow: 0 0 20px blue;   
+}
+a{
+    text-decoration: none;
+    align-self: left;
+    color: black;
+    font-weight: bold;
+}
+input:hover{
+    background-color: rgb(1, 15, 1);
+}
+input::content{
+    color: white;
+    background-color: white;
+}footer{
+    opacity: 0;
+}
+footer:hover{
+    opacity: 1;
+    color: rgb(78, 2, 2);
+}

@@ -1,0 +1,96 @@
+STYLE{
+    padding: 0;
+    margin: 0;
+    font-size: 11px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.code-input{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px;
+    justify-content: center;
+    align-content: center;
+    padding-left: 10px;
+    align-content: center;
+    padding-left: 10px;
+}
+form{
+    box-sizing: border-box;
+    background-color: transparent;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    box-shadow: 0 0 30px #fff;
+    border-radius: 10px;
+    color: white;
+    padding-left: 20px;
+    backdrop-filter: blur(20px);
+}
+body{
+    background-color: color-mix(in srgb,black 90%,grey 5%);
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    margin-top: 50px;
+    height: 100vh;
+    background-image: url(bg14.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+input{
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+    border-radius: 5px;
+    align-content: center;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    content: normal;
+    margin-left: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+}
+button{
+    border-radius: 5px;
+    background-color: transparent;
+}
+button:hover{
+    background-color: rgb(52, 75, 52);
+    box-shadow: 0 0 20px #ffff;
+    
+}
+h1{
+    color: blue;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+.code-input{
+    align-content: center;
+    justify-content: center;
+    padding: 5px;
+    
+}
+form:hover{
+    box-shadow: 0 0 30px blue;
+}
+footer{
+    opacity: 0;
+}
+footer:hover{
+    opacity: 1;
+    color: #790404;
+}

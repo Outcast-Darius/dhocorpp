@@ -1,0 +1,139 @@
+style{
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+}
+body{
+    background-color: rgb(8, 122, 94);
+    background-image: url(Image4.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin-left: 20px;
+    margin-right: 10px;
+    padding-bottom: 50px;
+}
+button{
+    width: auto;
+    height: 50px;
+    background-color: transparent;
+    align-self: relative;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+}
+button:hover{
+    background-color: rgb(22, 190, 22);
+    box-shadow:0 0 20px blue;
+    animation: 3s ease-in-out;
+}
+button a{
+    color: rgb(233, 89, 6);
+}
+button a:hover{
+    color: black;
+}
+a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+
+}
+h1{
+    color: darkblue;
+}
+
+h2{
+    color: #13a838;
+    font-family: 'Times New Roman', Times, serif;
+    align-self: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+   margin-left: 40%;
+   text-decoration: underline;
+   text-shadow: 0 0 10px;
+   font-size: 2.0em;
+   backdrop-filter: blur(20px);
+   border: 0;
+   border-radius: 5px;
+   padding-left: 20px;
+   width: 350px;
+}
+
+hr{
+    color: transparent;
+    height: 5px;
+    width: 100%;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 20px transparent;
+}
+footer{
+    margin-bottom: 25px;
+    position: fixed;
+    margin-right: 0;
+}
+div button{
+    top: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    position:absolute;
+    background-color: transparent;
+    border: none;
+    padding-bottom: 10px 10px;
+    color: white;
+    backdrop-filter:  blur(30px);
+}
+div button:hover{
+    background-color: rgb(189, 52, 3);
+    
+    box-shadow: 0 0 20px grey;
+}
+div.prev{
+    left: 0;
+    position: absolute;
+}
+button.next{
+    right: 0;
+   position: absolute;
+}
+.slider{
+    backdrop-filter: blur(20px);
+    margin-left: 300px;
+    width: 700px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5) ;
+    justify-content: center;
+    border: 0;
+    padding-left: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 50px;
+}
+.slides{
+    display: flex;
+    width: 2800px;
+    animation: slide 50s infinite;
+    transition: .5s;
+    border-radius: 10px;
+    padding-left: 50px;
+}
+.slide{
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+    padding-left: 50px;
+    box-shadow: 0 0 20px;
+    border-radius: 10px;
+}
+@keyframes slide{
+    0%{transform:translateX(0);}
+    25%{transform: translateX(-700px);}
+    50%{transform: translateX(-1400px);}
+    75%{transform: translateX(-2100px);}
+    100%{transform: translateX(-2800px);}
+    125%{transform: translateX(-700px);}
+}

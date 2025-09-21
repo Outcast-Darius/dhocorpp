@@ -1,0 +1,41 @@
+style{
+    padding: 0;
+    margin: 0;
+    font-size: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background: color-mix(in srgb, blue 40%,rgb(2, 37, 18) 40%);
+    flex-direction: column;
+    display: flex;
+    justify-content: left;
+    justify-items: left;
+    align-items:left;
+    align-content: left;
+    background-color: rgb(43, 41, 41);
+    background-color: black; background: linear-gradient(rgb(27, 27, 27), rgb(27, 27, 27));
+    background-blend-mode: color-burn;
+    background-blend-mode: luminosity;
+}
+embed{
+    height: 300px;
+    border: 0;
+    border-radius: 5px;
+    width: 100%;
+    align-self: center;
+
+}
+button{
+    background-color: transparent;
+    border-radius: 5px;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    padding: 20px;
+    margin: 10px;
+    width: auto;
+    height: 20px;
+    transform: translateX(-50%);
+    grid-template-rows: max-content;
+}
